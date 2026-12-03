@@ -5,6 +5,11 @@ Published and verified on 17 October 2026:
 - [Support](https://yomu.neorgon.com/naninani/)
 - [Privacy policy](https://yomu.neorgon.com/naninani/privacy/)
 
+The support page opens with a link to the App Store
+(`https://apps.apple.com/app/id6823867428`, the app's own id, so each visitor
+lands in their own storefront). The reader's empty page and footer link to it
+too (`js/strings-app.js`), except in an embed.
+
 Both URLs returned HTTP 200 with content matching the reviewed local files.
 GitHub Pages published the release work through `03a0f4d`; the iPhone build
 1.0.2 (4) bundles that same shared engine and audio revision. Later page-only
