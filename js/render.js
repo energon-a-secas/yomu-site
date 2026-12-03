@@ -7,6 +7,7 @@
 
 import { $, clear, fill, h } from './utils.js';
 import { ui, t, EXAMPLES } from './strings.js';
+import { APP_STORE_URL } from './strings-app.js';
 import { readingNodes, selectable } from './render-reading.js';
 import { kanjiOrder, kanjiNode } from './render-kanji.js';
 import { summarize, inTextNode, noteNode } from './render-notes.js';
@@ -58,7 +59,24 @@ function emptyNode() {
       h('span', { class: 'example-ja', lang: 'ja' }, ex.ja),
       h('span', { class: 'example-tr' }, t(ex)),
     ])))),
+    appNode(),
   ];
+}
+
+/**
+ * Naninani, the iPhone app built on this reader, named once under the
+ * examples, where a visitor has read nothing yet and is choosing a start.
+ * An embed hides it (style.css): the host's sheet is no place for it.
+ */
+function appNode() {
+  return h('aside', { class: 'app-note', 'aria-labelledby': 'app-note-title' }, [
+    h('p', { class: 'app-note-title', id: 'app-note-title' }, ui('appTitle')),
+    h('p', { class: 'app-note-lead' }, ui('appLead')),
+    h('p', { class: 'app-note-links' }, [
+      h('a', { href: APP_STORE_URL, target: '_blank', rel: 'noopener noreferrer' }, ui('appStore')),
+      h('a', { href: 'naninani/' }, ui('appHelp')),
+    ]),
+  ]);
 }
 
 function searchIcon() {
