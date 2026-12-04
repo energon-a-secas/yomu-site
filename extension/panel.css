@@ -1,0 +1,6 @@
+:root { color-scheme: dark; --bg: #040714; --ink: #e8e9f3; --line: #2a2f4a; }
+html, body { height: 100%; margin: 0; background: var(--bg); color: var(--ink); }
+body { display: flex; flex-direction: column; font: 14px/1.4 system-ui, sans-serif; }
+#notice { margin: 0; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+#notice[hidden] { display: none; }
+iframe { flex: 1; width: 100%; border: 0; background: var(--bg); }
