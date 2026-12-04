@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "short_name": "Yomu",
+  "description": "__MSG_description__",
+  "version": "0.1.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy55aCutCrvRmczybcMlf1GqZgfVzAuZDbgNhEOKtdKf0/V59OETfIC5qXX4JGqTJhpxLgdkQV4NnVUUkbfUuoI+lkxUDqI3h5qcCbpuZxiPLSeaWEfYSWdLXCnUT8IbYNtMHyEXmv8kPxLdNGIKULMFRQuscTtkFw5x9azl5ubxiG7JhrFWkyUX38/1yAIpWjvWMBfsouSDe+fPnOjpjkLvQR1NPzacGjOizxD+ur3FENEuFFkw1lACDbVvUn3FIcuL3Gp0CPeTU9TAE0xo6nHeMLQ4VeHCvP+meFAW9aFtNPHLK3TQpSKW4ZpM7rj82CKLVNALpUzoEHlJKSEcvCQIDAQAB",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["sidePanel", "contextMenus", "storage", "activeTab", "scripting"],
+  "host_permissions": ["https://yomu.neorgon.com/*"],
+  "commands": {
+    "read-selection": {
+      "suggested_key": { "default": "Alt+Shift+Y" },
+      "description": "__MSG_commandRead__"
+    }
+  }
+}

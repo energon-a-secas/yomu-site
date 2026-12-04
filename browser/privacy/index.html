@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://cdn.neorgon.org/v1.0.0/; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Yomu for Chrome privacy policy | Neorgon</title>
+  <meta name="description" content="How the Yomu browser extension handles the Japanese you select and what its side panel keeps.">
+  <link rel="canonical" href="https://yomu.neorgon.com/browser/privacy/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="neo-mark" content="on">
+  <link rel="stylesheet" href="https://cdn.neorgon.org/v1.0.0/styles/base.css">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/neorgon-header.css">
+  <link rel="stylesheet" href="../../css/neorgon-footer.css">
+  <link rel="stylesheet" href="../../naninani/info.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header-bar" data-header-mode="app">
+    <div class="header-logo"><a class="header-title-link" href="../../"><img class="header-logo-img" src="../../energon-classic-logo.png" alt=""><span class="info-brand">Yomu</span></a></div>
+  </header>
+  <main id="main" tabindex="-1">
+    <article class="info-document">
+      <p class="info-kicker">Yomu for Chrome and Edge · 4 December 2026</p>
+      <h1>What you select<br>stays in your browser.</h1>
+      <p class="info-lead">Privacy policy for the Yomu browser extension, developed by Neorgon.</p>
+      <div class="info-summary">
+        <p>The extension opens Yomu (yomu.neorgon.com) in your browser’s side panel and hands it the Japanese you select, when you ask. Yomu reads that text inside your browser. Neither the extension nor Yomu sends the text you select to Neorgon or to anyone else.</p>
+      </div>
+
+      <section id="extension" aria-labelledby="extension-title">
+        <h2 id="extension-title">What the extension does</h2>
+        <ul>
+          <li><strong>It reads a selection only when you ask.</strong> Choosing <em>Read in Yomu</em> from the right-click menu, or pressing the extension’s keyboard shortcut, gives it the text you selected on that page. It does not read pages, your browsing history or anything you type, and it does nothing on a page until you use one of those two.</li>
+          <li><strong>It keeps your last selection in memory.</strong> So that reopening the side panel shows your last reading, the selection is kept in the browser’s session storage for this extension. The browser clears it when it closes. It is not written to disk by the extension and is not synced.</li>
+          <li><strong>It passes the text to Yomu’s page, inside your browser.</strong> The side panel shows yomu.neorgon.com and gives it the text with a browser message between the two, never in a web address.</li>
+          <li><strong>It has no analytics, ads or remote code of its own.</strong></li>
+        </ul>
+      </section>
+
+      <section id="yomu" aria-labelledby="yomu-title">
+        <h2 id="yomu-title">What Yomu’s page does in the panel</h2>
+        <p>The side panel is the Yomu website, so it behaves as Yomu does in a tab:</p>
+        <ul>
+          <li>It analyzes the text with dictionary files it downloads from yomu.neorgon.com. The text itself is not uploaded, and the panel does not save it.</li>
+          <li>Kanji and words you save, and your display choices, are kept in your browser’s storage for yomu.neorgon.com. If you sign in to the optional Neorgon account, they sync with that account as they do on the website. Signing in is never required.</li>
+          <li>The text goes to DeepL or Google Translate only if you click one of those links, which open in a new tab. <em>Translate here</em> uses your browser’s own translator on your device.</li>
+          <li>Like the rest of yomu.neorgon.com, the page counts visits with Cloudflare Web Analytics and GoatCounter, which use no cookies and do not receive your text. They are skipped when your browser sends Do Not Track or Global Privacy Control.</li>
+        </ul>
+      </section>
+
+      <section id="remove" aria-labelledby="remove-title">
+        <h2 id="remove-title">Removing data</h2>
+        <p>Closing the browser clears the extension’s copy of your last selection. Removing the extension removes it too. What Yomu keeps (your saved kanji and words) is removed from Yomu itself, with Clear all in My kanji, or by clearing yomu.neorgon.com’s site data in your browser.</p>
+      </section>
+
+      <section id="contact" class="info-contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Questions or changes</h2>
+        <p>For support or privacy requests, contact Neorgon at <a href="mailto:support@neorgon.org?subject=Yomu%20extension%20privacy">support@neorgon.org</a>. We will update this policy, and the date above, when the extension’s data practices change.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="neo-footer" data-footer-mode="minimal"><div class="neo-footer-inner"><span>© 2026 Neorgon</span><nav class="info-related-links" aria-label="Related pages"><a href="../../">Yomu on the web</a><a href="https://neorgon.com/" rel="noreferrer">Neorgon</a></nav></div></footer>
+</body>
+</html>
