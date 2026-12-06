@@ -31,6 +31,10 @@ export const ALLOWED_ORIGINS = Object.freeze([
   'https://runcible.neorgon.com',
   'http://localhost:8878',
   'http://127.0.0.1:8878',
+  // Yomu's Chrome extension (extension/): its side panel frames this page.
+  // The id is fixed by the "key" in extension/manifest.json, and
+  // tests/extension.test.mjs holds the two together.
+  'chrome-extension://bcoddnkcnepcmaemckmijbdpbaonoedi',
 ]);
 
 const LANGS = ['en', 'es'];

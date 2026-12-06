@@ -1,0 +1,11 @@
+{
+  "name": { "message": "Yomu: read Japanese" },
+  "description": { "message": "Select Japanese on any page and read it in Yomu: furigana, romaji, meanings, sound and grammar notes, recorded voices." },
+  "actionTitle": { "message": "Open Yomu" },
+  "menuRead": { "message": "Read “%s” in Yomu" },
+  "commandRead": { "message": "Read the selected text in Yomu" },
+  "panelTitle": { "message": "Yomu" },
+  "tooLong": { "message": "Yomu reads up to 2,000 characters at a time, so only the first 2,000 of your selection are shown." },
+  "offline": { "message": "Yomu could not be reached. Check your connection, then reopen this panel." },
+  "noSelection": { "message": "Select some Japanese on the page first." }
+}

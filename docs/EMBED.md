@@ -65,6 +65,12 @@ Yomu accepts messages only from:
 
 - `https://runcible.neorgon.com`
 - `http://localhost:8878` and `http://127.0.0.1:8878` (Runcible's dev server)
+- `chrome-extension://bcoddnkcnepcmaemckmijbdpbaonoedi`, Yomu's Chrome
+  extension (`extension/`, its README), whose side panel frames
+  `https://yomu.neorgon.com/?embed=1`. The id comes from the `key` in
+  `extension/manifest.json`; `tests/extension.test.mjs` fails if the two part.
+  The Web Store gives the published extension an id of its own, which joins
+  this list when it is known.
 
 It checks `event.origin` and `event.source === window.parent` before anything
 else, and posts only to the origin of the last accepted `yomu:hello`. A new host
