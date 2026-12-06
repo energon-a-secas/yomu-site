@@ -57,10 +57,26 @@ in this browser.
 - **Saved phrases** -- the bookmark beside Clear keeps a text on purpose, whatever Remember says: it stays in History until you unsave it, still counts when you read it again, and goes into My kanji's backup
 - **Play** -- five short games: four with the characters that look alike (pick the kana or kanji among its look-alikes, find the odd one in a grid, timed or not, tell カ from 力 by the word around it, and decode katakana names to Tom and Mary; the pairs you mix up come round more often), and *Where are the spaces?*, which hands you a line with no gaps to mark where each word ends, from hiragana sentences up to katakana compounds, and shows the reason for each space
 - **Translation on the page** -- in Chrome or Edge on a computer, the browser's own on-device translator writes the translation under the reading, after one click; the text never leaves the device. Elsewhere, DeepL and Google Translate open in a new tab
-- **Sound it out** -- a word's beats one at a time, then the whole word, spoken with the device's Japanese voice
+- **Sound it out** -- a word's beats one at a time, then the whole word
+- **Recorded voices** -- four recorded voices (Konoha, Yuki, Kuon and Hiroki) say every beat, the sound notes, the phrase library, the dictionary's most common words and many kanji readings, each recording checked against the reading Yomu shows; anything else is said by the device's Japanese voice
+- **Search** -- look a word up in Japanese, English, Spanish or romaji however it is typed, find a kanji by its parts, and browse the idioms and proverbs, the counters and the kanji by school grade or (unofficial) JLPT level
+- **A page for every kanji** -- its strokes drawn one at a time, its readings and words said aloud, the kanji that share its parts and the ones that look like it
+- **English and Spanish** -- the page, the notes and the meanings in either language
 - **Phrases** -- 71 everyday phrases and 8 short dialogues written for Yomu, with set phrases to practise as chunks
 - **Embeddable** -- Runcible opens Yomu in a side sheet when a phrase in a chapter is tapped (`docs/EMBED.md`)
-- **On every device, if you sign in** -- one Neorgon account syncs My kanji, saved phrases, Play's scores and the display choices through Convex; an unsave or Clear all reaches the other devices too, and the text in the box and History's unsaved texts never leave this browser
+- **On every device, if you sign in** -- one Neorgon account syncs My kanji, saved phrases, saved words, Play's scores and the display choices through Convex; an unsave or Clear all reaches the other devices too, and the text in the box and History's unsaved texts never leave this browser
+
+---
+
+## On iPhone: Naninani
+
+[Naninani](https://apps.apple.com/app/id6823867428) is Yomu as a native
+iPhone app, built in the sibling `yomu-ios` repository: the same analyzer,
+dictionaries and recordings, run on the phone through JavaScriptCore, with
+kana practice and games, story practice, kanji cards and a Share sheet
+action. Its help and privacy pages are served from this site's
+[`naninani/`](naninani/) (yomu.neorgon.com/naninani/), and the empty page and
+the footer link to it. It is not available on Android.
 
 ---
 
@@ -132,7 +148,7 @@ Dictionary data: JMdict and KANJIDIC by the Electronic Dictionary Research and
 Development Group (CC BY-SA 4.0), with their Spanish translations (KANJIDIC's
 compiled by Francisco Gutierrez and provided by Gabriel Sanroman), KanjiVG by
 Ulrich Apel (CC BY-SA 3.0),
-Tatoeba (CC BY 2.0 FR, word ranking only).
+Tatoeba (CC BY 2.0 FR: the example sentences, each linked to its page, and word ranking).
 
 ---
 

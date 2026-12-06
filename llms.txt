@@ -296,6 +296,15 @@ of characters was mixed up, so a pair mixed up comes round more often. No
 text is kept. Signed in, the scores and pairs also sync to the account
 (Privacy).
 
+## Naninani, the iPhone app
+
+Naninani (https://apps.apple.com/app/id6823867428) is Yomu as a native
+iPhone app: the same analyzer and data, run on the phone, with kana practice
+and games, a short story to read aloud, kanji cards and the Share sheet's
+"Read in Naninani". Its help and privacy pages are
+https://yomu.neorgon.com/naninani/ and
+https://yomu.neorgon.com/naninani/privacy/. It is not on Android.
+
 ## Data and licences
 
 - JMdict and KANJIDIC, by the Electronic Dictionary Research and Development
@@ -312,11 +321,12 @@ text is kept. Signed in, the scores and pairs also sync to the account
   names no evidence reaches, a class written for Yomu (Romeo is a person);
   it carries the same licence block
 - KanjiVG, by Ulrich Apel, CC BY-SA 3.0: the parts of each kanji
-- Tatoeba, CC BY 2.0 FR: used only to rank how common each word is, to
-  choose and count names, and, through the English translations of its
-  Japanese sentences, to choose which JMnedict spelling of a katakana name
-  is shown (ジョン John, not Jon) and whether the game calls it a name or a
-  place; no sentence ships
+- Tatoeba, CC BY 2.0 FR: the example sentences a word shows (up to ten
+  per word and reading, each linked to its page on tatoeba.org), and to
+  rank how common each word is, to choose and count names, and, through
+  the English translations of its Japanese sentences, to choose which
+  JMnedict spelling of a katakana name is shown (ジョン John, not Jon) and
+  whether the game calls it a name or a place
 - The phrase library, the notes, the deinflection rules, and Play's hints,
   example words, look-alike rules, the Name decoder's few authored name
   classes and the spaces game's compound lines are written for Yomu and are

@@ -16,6 +16,10 @@
 .info-document a:hover { text-decoration-thickness: 2px; }
 .info-document .info-kicker { color: var(--text-muted); font-size: .875rem; letter-spacing: .08em; text-transform: uppercase; }
 .info-document .info-lead { color: var(--text-secondary); font-size: 1.25rem; line-height: 1.6; }
+.info-document .info-store { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; margin: 0 0 1.25rem; }
+.info-document .info-store a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 1px solid var(--accent-bright); border-radius: 8px; font-weight: 650; text-decoration: none; }
+.info-document .info-store a:hover { background: var(--surface-2); }
+.info-document .info-store span { color: var(--text-muted); font-size: .875rem; }
 .info-summary { border-block: 1px solid var(--border); padding: 1.25rem 0 .25rem; margin: 2rem 0; }
 .info-contents { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; padding: .5rem 0; }
 .info-contents a { display: inline-flex; align-items: center; min-height: 44px; }
