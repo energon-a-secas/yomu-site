@@ -64,8 +64,8 @@ export const STRINGS = Object.freeze({
 
   textLabel: { en: 'Japanese text', es: 'Texto en japonés' },
   textHint: {
-    en: 'Paste a line you met: a sign, a lyric, a message, a sentence from a book.',
-    es: 'Pega una línea que encontraste: un cartel, una canción, un mensaje, una frase de un libro.',
+    en: 'Paste a line you met: a sign, a lyric, a message, a sentence from a book. It is read in this browser, and leaves it only if you sign in to sync.',
+    es: 'Pega una línea que encontraste: un cartel, una canción, un mensaje, una frase de un libro. Se lee en este navegador y solo sale de él si inicias sesión para sincronizar.',
   },
   clear: { en: 'Clear', es: 'Borrar' },
   tooLong: { en: 'Reading the first {n} characters.', es: 'Se leen los primeros {n} caracteres.' },

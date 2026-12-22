@@ -170,13 +170,15 @@
             </div>
           </div>
           <textarea class="textarea yomu-text" id="yomu-text" lang="ja" rows="2" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="text-hint too-long"></textarea>
-          <p class="field__hint" id="text-hint" data-ui="textHint">Paste a line you met: a sign, a lyric, a message, a sentence from a book.</p>
+          <p class="field__hint" id="text-hint" data-ui="textHint">Paste a line you met: a sign, a lyric, a message, a sentence from a book. It is read in this browser, and leaves it only if you sign in to sync.</p>
           <p class="quiet too-long" id="too-long" hidden></p>
         </section>
 
         <!-- Outside the input on purpose: an embed hides the input and still says
              what is loading and what failed. -->
-        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <!-- The words here are the page before its script has run, in both languages because the
+             saved one is not known yet; paintStatus replaces them. -->
+        <p class="status" id="status" role="status" aria-live="polite">Loading the reader. <span lang="es">Cargando el lector.</span></p>
         <!-- "You read this before" (js/render-remember.js): while Remember is on,
              or for a saved text. A live region that stays in the page; only its
              text changes. -->
