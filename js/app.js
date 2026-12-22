@@ -27,9 +27,14 @@ function init() {
   if (document.querySelector('meta[name="clerk-publishable-key"]')) import('./events-sync.js').then((m) => m.startAccounts()).catch((err) => console.warn('[yomu] accounts', err));
   // A link from another Neorgon site wins over what this browser kept. The
   // kept text is restored, not loaded anew: My kanji already counted it.
+  // Text typed while the page was still loading wins over both: it is what the
+  // learner is looking at, and the kept text used to be written over it.
+  const box = document.getElementById('yomu-text');
+  const early = box ? box.value : '';
   const linked = takeFragmentText();
   const kept = linked === null ? savedText(state) : '';
-  if (linked) loadText(linked, { source: 'link' }).catch(() => {});
+  if (early.trim()) loadText(early, { source: 'typed' }).catch(() => {});
+  else if (linked) loadText(linked, { source: 'link' }).catch(() => {});
   else if (kept) loadText(kept, { restore: true }).catch(() => {});
   else analyzeNow().catch(() => {});
   // A #t= link followed from the page itself changes only the fragment.

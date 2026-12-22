@@ -227,7 +227,8 @@ export function focusHome() {
 export function loadText(text, { restore = false, source = 'typed' } = {}) {
   if (!restore) beginSession(source);
   const ta = $('yomu-text');
-  if (ta) { ta.value = text; autosize(ta); }
+  // Writing the same value back would move the caret to the end mid-sentence.
+  if (ta) { if (ta.value !== text) ta.value = text; autosize(ta); }
   setText(state, text);
   saveText(state, text);
   state.selected = null;
